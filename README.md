@@ -6,6 +6,12 @@ Void Bastion is a fleet-command game about surviving and destroying an evolving 
 
 The project was created by [Kean Lai](https://github.com/JamesLee5182) and [Chan Tze Yuon](https://github.com/TzeYuon) for **NUS Orbital 2026 (Apollo)**. Its main technical goal was to simulate large numbers of enemies and projectiles while keeping targeting, pathfinding, combat and visual effects responsive.
 
+![A player fleet firing on an enemy swarm near a hive, surrounded by procedural terrain](docs/media/gameplay-combat.png)
+
+| Fleet customization in the hangar | Combat under fog of war |
+| --- | --- |
+| ![The hangar showing an Explorer destroyer, ship systems and available weapons](docs/media/hangar.png) | ![A fleet navigating a revealed area of the map while enemies approach through fog of war](docs/media/gameplay-fog-of-war.png) |
+
 ## Download
 
 [Download the latest Windows or macOS build from GitHub Releases](https://github.com/TzeYuon/void-bastion/releases).
